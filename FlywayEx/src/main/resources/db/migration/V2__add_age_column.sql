@@ -1,0 +1,2 @@
+ALTER TABLE usersFlyWay
+ADD COLUMN age INT;
